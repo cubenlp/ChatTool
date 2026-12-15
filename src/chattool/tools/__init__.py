@@ -5,7 +5,6 @@ _LAZY_ATTRS = {
     "InteractiveShell": ("chattool.tools.interact", "InteractiveShell"),
     "SimpleAsyncShell": ("chattool.tools.interact", "SimpleAsyncShell"),
     "SSLCertUpdater": ("chatdns", "SSLCertUpdater"),
-    "TPLogin": ("chattool.tools.tplogin", "TPLogin"),
 }
 
 
@@ -21,5 +20,4 @@ def __getattr__(name: str):
 __all__ = [
     "InteractiveShell", "SimpleAsyncShell",
     "SSLCertUpdater",
-    "TPLogin",
 ]

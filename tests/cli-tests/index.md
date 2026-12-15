@@ -43,8 +43,6 @@ tests/cli-tests/
 │   ├── test_chattool_release_tag_format.md
 │   ├── test_chattool_release_version_bump.md
 │   └── test_chattool_skill_practice_make_perfact_reference.md
-├── tplogin/
-│   └── test_chattool_tplogin_basic.md
 ```
 
 ## 文件级别说明

@@ -125,7 +125,7 @@ nav:
     - Nginx 配置生成: tools/nginx/index.md
     - Serve 本地服务: tools/serve/index.md
     - SVG 转 GIF: tools/svg2gif.md
-    - TP-Link 路由器: tools/tplogin.md
+    - TP-LINK 迁移到 ChatNet: tools/tplogin.md
     - CC-Connect 管理: tools/cc/index.md
     - CRS 已迁移至 ChatCRS: tools/crs/index.md
     - MCP 服务指南: mcp/index.md

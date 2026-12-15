@@ -171,7 +171,7 @@ chattool serve local . --html index.html --dry-run
 
 | Tool | Command | Description |
 |------|---------|-------------|
-| Network Tools | `chatnet` (from `chattool[arch]` / `ChatNet`) | Scan hosts, check ports, validate links, and inspect service URLs through the standalone ChatNet package |
+| Network Tools | `chatnet` (from `chattool[arch]` / `ChatNet`) | Manage TP-LINK routers, scan hosts, check ports, validate links and inspect service URLs |
 | Nginx Config | `chattool nginx` | Generate template-based reverse proxy and static site configs |
 | MCP Server | `chattool mcp info` / `chattool mcp inspect` | Inspect MCP server capabilities (JSON supported) |
 | Screenshot | `chattool serve capture` | Local webpage screenshot service |
@@ -194,6 +194,10 @@ python scripts/migrate_chattool_envs_to_chatarch.py --dry-run
 python scripts/migrate_chattool_envs_to_chatarch.py
 ```
 
+## TP-LINK router management
+
+ChatNet 0.2.7 moves the TP-LINK commands to `chatnet tplogin`. Install `chattool[network]` or `chattool[arch]` and keep your TPLink profile. Run `chatnet tplogin wan` for the WAN address and `chatnet tplogin ufw status` for port mappings. Python callers can import `TPLogin` from `chatnet`.
+
 ## CLI Tree
 
 `chattool --tree` is generated from the real Click/LazyGroup registry to lock the current parent command surface.
@@ -211,8 +215,7 @@ chattool  # Unified entry point for ChatTool services and scripts.
 ├── mcp  # MCP server inspection and launch helpers.
 ├── nginx  # Nginx configuration generation helpers.
 ├── serve  # Local service helpers.
-├── skill  # Install and manage ChatTool skills.
-└── tplogin  # TP-Link router helpers.
+└── skill  # Install and manage ChatTool skills.
 ```
 
 ## PyPI Package Scaffolding

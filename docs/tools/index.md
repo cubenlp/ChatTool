@@ -14,5 +14,5 @@ ChatTool 提供的各类工具，包括 Nginx 配置生成、内网穿透、本�
 - [Nginx 配置生成](nginx/index.md)
 - [Serve 本地服务](serve/index.md)
 - [SVG 转 GIF](svg2gif.md)
-- [TP-Link 路由器](tplogin.md)
+- [TP-LINK 路由管理迁移到 ChatNet](tplogin.md)
 - [CC-Connect 管理](cc/index.md)
