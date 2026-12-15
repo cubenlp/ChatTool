@@ -168,7 +168,6 @@ cli._lazy_commands.update(
         "client": _build_client_group,
         "nginx": lambda: _load_attr("chattool.tools.nginx.cli", "cli"),
         "mcp": lambda: _load_attr("chattool.mcp.cli", "cli"),
-        "tplogin": lambda: _load_attr("chattool.tools.tplogin_cli", "cli"),
         "browser": lambda: _load_attr("chattool.tools.browser.cli", "cli"),
         "skill": lambda: _load_attr("chattool.skill.cli", "skill_cli"),
         "cc": lambda: _load_attr("chattool.tools.cc.cli", "cli"),
@@ -187,7 +186,6 @@ cli._lazy_command_help.update(
         "nginx": "Nginx configuration generation helpers.",
         "serve": "Local service helpers.",
         "skill": "Install and manage ChatTool skills.",
-        "tplogin": "TP-Link router helpers.",
     }
 )
 

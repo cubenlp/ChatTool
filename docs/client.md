@@ -423,10 +423,12 @@ chattool client cert download
 pip install 'chattool[arch]'
 
 # 或单独安装/升级
-pip install 'ChatNet>=0.2.0,<0.3.0'
+pip install 'ChatNet>=0.2.7,<0.3.0'
 
 # 使用独立 CLI
 chatnet --help
+chatnet tplogin wan
+chatnet tplogin ufw status
 chatnet ping --network 192.168.1.0/24
 chatnet ssh --network 192.168.1.0/24 --port 22
 chatnet links --url https://example.com

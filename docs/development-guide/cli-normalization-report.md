@@ -117,7 +117,7 @@ DNS 是已迁出能力，不再是当前 ChatTool parent 的 nested 命令。以
 ### Explore / Network / TPLink
 
 - `chattool explore arxiv get`
-- `chattool tplogin ufw add`
+- 独立 `chatnet tplogin ufw add`
 - 历史项：`chattool network ping` 已迁出到独立 `ChatNet` / `chatnet`，不再作为 ChatTool parent 新命令参考。
 
 行为：

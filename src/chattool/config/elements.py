@@ -6,7 +6,6 @@ from .skills import SkillsConfig
 from .azure import AzureConfig
 from .aliyun import AliyunConfig
 from .tencent import TencentConfig
-from .tplink import TPLinkConfig
 from .browser import BrowserConfig
 
 __all__ = [
@@ -18,6 +17,5 @@ __all__ = [
     "AliyunConfig",
     "TencentConfig",
     "BrowserConfig",
-    "TPLinkConfig",
     "SkillsConfig",
 ]

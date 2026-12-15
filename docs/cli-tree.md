@@ -15,12 +15,11 @@ chattool  # Unified entry point for ChatTool services and scripts.
 ├── mcp  # MCP server inspection and launch helpers.
 ├── nginx  # Nginx configuration generation helpers.
 ├── serve  # Local service helpers.
-├── skill  # Install and manage ChatTool skills.
-└── tplogin  # TP-Link router helpers.
+└── skill  # Install and manage ChatTool skills.
 ```
 
 ## 验证
 
 - 源码入口：`chattool.client.main.cli`
 - 回归测试：`tests/mock-cli-tests/client/test_chattool_version_tree_basic.py`
-- 发布版本：`chattool==7.1.5`
+- TP-LINK 管理已迁入 [ChatNet](tools/tplogin.md)。

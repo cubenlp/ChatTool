@@ -38,10 +38,13 @@ arch = [
     "ChatGH>=0.2.6,<0.3.0",
     "ChatUp>=0.2.0,<0.3.0",
     "ChatPyPI>=0.2.3,<0.3.0",
-    "ChatNet>=0.2.0,<0.3.0",
+    "ChatNet>=0.2.7,<0.3.0",
     "ChatLark>=0.1.1,<0.2.0",
     "ChatImg[images]>=0.1.3,<0.2.0",
     "ChatZulip>=0.1.0,<0.2.0",
+]
+network = [
+    "ChatNet>=0.2.7,<0.3.0",
 ]
 crs = [
     "ChatCRS>=0.3.5,<0.4.0",
@@ -97,7 +100,7 @@ setup = [
     "chatup>=0.2.0,<0.3.0",
 ]
 tools = [
-    "chattool[batch,browser,client,dns,images,interactive,lark,mcp,serve,screenshot,zulip]",
+    "chattool[batch,browser,client,dns,images,interactive,lark,mcp,network,serve,screenshot,zulip]",
 ]
 tests = [
     "coverage",

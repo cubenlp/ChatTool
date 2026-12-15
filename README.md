@@ -223,6 +223,10 @@ chatpypi probe mychat
 
 如只想生成代码与测试骨架，可以用 `--without-mkdocs` 跳过 mkdocs/docs，用 `--without-workflows` 跳过 `.github/workflows/`。
 
+## TP-LINK 路由器管理
+
+从 ChatNet 0.2.7 起，使用 `chatnet tplogin` 管理路由器。安装 `chattool[network]` 或 `chattool[arch]` 后，运行 `chatnet tplogin wan` 查询上级网络地址，运行 `chatnet tplogin ufw status` 查看端口映射。原有 TPLink 配置可直接沿用。详见[迁移说明](docs/tools/tplogin.md)。
+
 ## CLI 树
 
 `chattool --tree` 从真实 Click/LazyGroup 注册面生成，用于锁定当前 parent command surface。
@@ -240,8 +244,7 @@ chattool  # Unified entry point for ChatTool services and scripts.
 ├── mcp  # MCP server inspection and launch helpers.
 ├── nginx  # Nginx configuration generation helpers.
 ├── serve  # Local service helpers.
-├── skill  # Install and manage ChatTool skills.
-└── tplogin  # TP-Link router helpers.
+└── skill  # Install and manage ChatTool skills.
 ```
 
 ## 开源协议
