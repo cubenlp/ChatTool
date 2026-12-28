@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 本项目按日期记录更新；正式发版信息也记录在本文件，不再维护待发布分组。
 
+## 2026-12-28
+
+- 修复流式回复在 SSE 的 `data:` 后没有空格时丢失内容或忽略 `[DONE]` 的问题。
+
 ## 2026-12-15
 
 - `7.1.7` 将 TP-LINK 路由器管理迁至 ChatNet。移除 `chattool tplogin`、内嵌客户端及 TPLink 配置注册。改用 `chatnet tplogin` 和 `from chatnet import TPLogin`，已有 TPLink 配置和规则备份可沿用。
