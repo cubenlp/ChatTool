@@ -221,19 +221,11 @@ class Chat(HTTPClient):
                     response=stream
                 )
             async for line in stream.aiter_lines():
+                line = line.removeprefix("data:").strip()
                 if not line:
                     continue
-                # 去掉 "data: " 前缀
-                if line.startswith("data: "):
-                    line = line[6:]
-                
-                # 检查是否结束
-                if line.strip() == "[DONE]":
+                if line == "[DONE]":
                     break
-                
-                # 跳过空行
-                if not line.strip():
-                    continue
                 try:
                     # 解析 JSON
                     chunk_data = json.loads(line)
